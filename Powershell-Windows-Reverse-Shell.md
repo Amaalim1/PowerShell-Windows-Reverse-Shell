@@ -21,6 +21,7 @@ wget https://raw.githubusercontent.com/besimorhino/powercat/master/powercat.ps1
 
 Start a Python web server to enable file transfer:
 python3 -m http.server 80
+
 ![Starting Python server](Images/StartingPythonserver.png)
 
 ### Set Up Netcat Listener
